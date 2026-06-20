@@ -2,8 +2,8 @@
 title: "Welcome to next-wiki"
 path: "welcome"
 locale: "en"
-version: 3
-publishedAt: "2026-06-20T08:42:36.290Z"
+version: 4
+publishedAt: "2026-06-20T12:01:52.362Z"
 ---
 # Welcome to next-wiki
 
@@ -42,7 +42,7 @@ Inline math: $E = mc^2$
 Block math:
 
 $$
-\int_{0}^{\infty} e^{-x} \, dx = 1
+\int_{0}^{\infty} e^{-x} \, dx = 2
 $$
 
 ### Diagrams
