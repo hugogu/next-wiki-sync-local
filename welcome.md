@@ -2,8 +2,8 @@
 title: "Welcome to next-wiki"
 path: "welcome"
 locale: "en"
-version: 4
-publishedAt: "2026-06-20T12:01:52.362Z"
+version: 7
+publishedAt: "2026-06-21T08:37:33.485Z"
 ---
 # Welcome to next-wiki
 
@@ -25,7 +25,7 @@ This is the first published page. Every page is authored in **Markdown** and ren
 ## Markdown support
 
 Pages support standard Markdown plus GitHub-flavored extras such as tables, task lists, fenced code blocks with syntax highlighting, LaTeX math, and Mermaid diagrams.
-
+![AI generated illustration](./assets/e348a884-0aa4-4f28-bcc9-7bee6c3d744c.jpg)
 ```js
 // A small example
 function greet(name) {
